@@ -1,5 +1,8 @@
 # Out Run HD (openMSX)
 
+> [!WARNING]
+> **FUNZIONA SOLO SU openMSX, NON SU UN MSX VERO.** È un esperimento, fatto per vedere fin dove si può spingere l'emulatore: usa un turbo R accelerato 32 volte, che nella realtà non esiste.<br><br>**RUNS ONLY ON openMSX, NOT ON A REAL MSX.** This is an experiment, made to see how far the emulator can be pushed: it uses a turbo R sped up 32 times, which does not exist in real life.
+
 *(English below)*
 
 Remake amatoriale e gratuito di Out Run per MSX2 (1988), pensato per l'emulatore **openMSX**.

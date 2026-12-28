@@ -1,7 +1,7 @@
 # Out Run HD (openMSX)
 
 > [!WARNING]
-> **FUNZIONA SOLO SU openMSX, NON SU UN MSX VERO.** È un esperimento, fatto per vedere fin dove si può spingere l'emulatore: usa un turbo R accelerato 32 volte, che nella realtà non esiste.<br><br>**RUNS ONLY ON openMSX, NOT ON A REAL MSX.** This is an experiment, made to see how far the emulator can be pushed: it uses a turbo R sped up 32 times, which does not exist in real life.
+> **FUNZIONA SOLO SU openMSX, NON SU UN MSX VERO.** È un esperimento, fatto per vedere fin dove si può spingere l'emulatore.<br><br>**RUNS ONLY ON openMSX, NOT ON A REAL MSX.** This is an experiment, made to see how far the emulator can be pushed.
 
 *(English below)*
 
@@ -30,7 +30,7 @@ Vai in [Releases](../../releases) e scarica `OutRun_HD_v1.0_patch.zip`.
 - le ROM di sistema del Panasonic FS-A1GT
 - `yrw801.rom` per la musica MoonSound. Senza, usa `Avvia OutRun HD senza MoonSound.bat`
 
-Non può funzionare su un MSX vero: usa un turbo R accelerato 32 volte.
+Non può funzionare su un MSX vero.
 
 ## Cosa c'è di nuovo
 

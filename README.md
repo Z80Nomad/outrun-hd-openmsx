@@ -16,7 +16,7 @@ Tutte e 15 le tappe sono state ridisegnate a 32768 colori e girano a 60 fotogram
 
 ## Scaricare
 
-Vai in [Releases](../../releases) e scarica `OutRun_HD_v1.1_patch.zip`.
+Scarica [OutRun_HD_v1.1_patch.zip](https://github.com/Z80Nomad/outrun-hd-openmsx/raw/main/OutRun_HD_v1.1_patch.zip).
 
 ## Come si avvia
 
@@ -56,7 +56,7 @@ All 15 stages have been redrawn in 32768 colours and run at 60 frames per second
 
 **New in v1.1:** the songs are now the right ones: Magical Sound Shower, Passing Breeze and Splash Wave. The titles were these before, but two songs out of three were different ones. Road edges and lines are smoother.
 
-**Download:** go to [Releases](../../releases) and get `OutRun_HD_v1.1_patch.zip`.
+**Download:** [OutRun_HD_v1.1_patch.zip](https://github.com/Z80Nomad/outrun-hd-openmsx/raw/main/OutRun_HD_v1.1_patch.zip).
 
 **How to start**
 

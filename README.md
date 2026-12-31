@@ -10,7 +10,7 @@ Tutte e 15 le tappe sono state ridisegnate a 32768 colori e girano a 60 fotogram
 
 ![Out Run HD](schermata.png)
 
-> **Qui trovi solo la patch.** La ROM del gioco e i BIOS non sono inclusi: per favore non chiederli e non condividerli qui.
+> **Qui trovi solo la patch.** La ROM del gioco e i BIOS non li posso includere, quindi serve la tua copia. Grazie per la comprensione!
 
 **Novità della v1.2:** tolti il lampo blu fra il titolo e la scelta della musica, il quadro nero all'inizio della gara e il taglio fra GAME OVER e mappa.
 
@@ -54,7 +54,7 @@ Non può funzionare su un MSX vero.
 A free, non-commercial fan remake of Out Run for MSX2 (1988), made for the **openMSX** emulator.
 All 15 stages have been redrawn in 32768 colours and run at 60 frames per second.
 
-> **This page contains the patch only.** The game ROM and the BIOS files are not included: please do not ask for them or share them here.
+> **This page contains the patch only.** I can't include the game ROM or the BIOS files, so you will need your own copy. Thanks for understanding!
 
 **New in v1.2:** the blue flash between the title and the music selection, the black frame at the start of the race and the cut between GAME OVER and the map are gone.
 
